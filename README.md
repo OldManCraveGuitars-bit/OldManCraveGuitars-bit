@@ -1,6 +1,6 @@
 # 기타 깎는 노인 · 게임 한글화
 
-**15개 기종 · 게임 45개 · 기타 패치 2개**
+**15개 기종 · 게임 46개 · 기타 패치 2개**
 
 기종을 펼치고 게임 제목을 누르면 패치와 적용 방법을 확인할 수 있습니다.
 
@@ -107,9 +107,10 @@
 </details>
 
 <details>
-<summary><strong>PS2 · 플레이스테이션 2</strong>　1개</summary>
+<summary><strong>PS2 · 플레이스테이션 2</strong>　2개</summary>
 
 - [내일의 죠 〈하얗게 불태워라!〉](https://github.com/OldManCraveGuitars-bit/PS2-Ashita-no-Joe-Masshiro-ni-Moe-Tsukiro-Kr)
+- [삐리리 불어봐! 재규어 〈내일의 점프〉](https://github.com/OldManCraveGuitars-bit/PS2-Pyuu-to-Fuku-Jaguar-Ashita-no-Jump-Kr)
 
 </details>
 

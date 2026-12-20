@@ -1,6 +1,6 @@
 # 기타 깎는 노인 · 게임 한글화
 
-**17개 기종 · 게임 48개 · 기타 패치 2개**
+**17개 기종 · 게임 49개 · 기타 패치 2개**
 
 기종을 펼치고 게임 제목을 누르면 패치와 적용 방법을 확인할 수 있습니다.
 
@@ -16,10 +16,11 @@
 </details>
 
 <details open>
-<summary><strong>SFC · 슈퍼 패미컴</strong>　3개</summary>
+<summary><strong>SFC · 슈퍼 패미컴</strong>　4개</summary>
 
 - [과장 시마 고사쿠 슈퍼 비즈니스 어드벤처](https://github.com/OldManCraveGuitars-bit/SFC-Kachou-Shima-Kousaku-Super-Business-Adventure-KR)
 - [힘내라 고에몽 3](https://github.com/OldManCraveGuitars-bit/SFC-Ganbare-Goemon-3-Shishi-Juurokubee-no-Karakuri-Manjigatame-Kr)
+- [힘내라 고에몽 반짝반짝 여행 〈내가 댄서가 된 이유〉](https://github.com/OldManCraveGuitars-bit/SFC-Ganbare-Goemon-Kirakira-Douchuu-Boku-ga-Dancer-ni-Natta-Wake-Kr)
 - [CB 캐라 워즈 〈잃어버린 개그〉](https://github.com/OldManCraveGuitars-bit/SFC-CB-Chara-Wars-Ushinawareta-Gag-KR)
 
 </details>

@@ -1,10 +1,10 @@
 # 기타 깎는 노인 · 게임 한글화
 
-**16개 기종 · 게임 47개 · 기타 패치 2개**
+**17개 기종 · 게임 48개 · 기타 패치 2개**
 
 기종을 펼치고 게임 제목을 누르면 패치와 적용 방법을 확인할 수 있습니다.
 
-[닌텐도](#닌텐도) · [세가](#세가) · [소니](#소니) · [마이크로소프트](#마이크로소프트) · [NEC](#nec)　|　[전체 저장소](https://github.com/OldManCraveGuitars-bit?tab=repositories)
+[닌텐도](#닌텐도) · [세가](#세가) · [소니](#소니) · [마이크로소프트](#마이크로소프트) · [NEC](#nec) · [반다이](#반다이)　|　[전체 저장소](https://github.com/OldManCraveGuitars-bit?tab=repositories)
 
 ## 닌텐도
 
@@ -161,5 +161,14 @@
 
 - [데어 랑그릿사 FX 초상화 색상 패치](https://github.com/OldManCraveGuitars-bit/langrisser-fx-jaundice-be-gone)
 - [PC-FX BIOS 한글 패치](https://github.com/OldManCraveGuitars-bit/PCFX-Bios-Kr)
+
+</details>
+
+## 반다이
+
+<details open>
+<summary><strong>WSC · 원더스완 컬러</strong>　1개</summary>
+
+- [기동전사 건담 기렌의 야망 특별편 〈푸른 별의 패자〉](https://github.com/OldManCraveGuitars-bit/WSC-Kidou-Senshi-Gundam-Giren-no-Yabou-Tokubetsu-Hen-Aoki-Hoshi-no-Hasha-Kr)
 
 </details>

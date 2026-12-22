@@ -1,6 +1,6 @@
 # 기타 깎는 노인 · 게임 한글화
 
-**17개 기종 · 게임 49개 · 기타 패치 2개**
+**17개 기종 · 게임 49개 · 기타 패치 2개 · 도구 1개**
 
 기종을 펼치고 게임 제목을 누르면 패치와 적용 방법을 확인할 수 있습니다.
 
@@ -125,7 +125,7 @@
 ## 마이크로소프트
 
 <details>
-<summary><strong>XBOX · 엑스박스</strong>　11개</summary>
+<summary><strong>XBOX · 엑스박스</strong>　11개 + 도구 1개</summary>
 
 - [건 발키리](https://github.com/OldManCraveGuitars-bit/XBOX-GunValkyrie-Kr)
 - [렌타 히어로 No.1](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr)
@@ -138,6 +138,10 @@
 - [크레이지 택시 3](https://github.com/OldManCraveGuitars-bit/XBOX-Crazy-Taxi-3-Kr)
 - [트라이앵글 어게인](https://github.com/OldManCraveGuitars-bit/XBOX-Triangle-Again-Kr)
 - [환마 귀무자](https://github.com/OldManCraveGuitars-bit/XBOX-Genma-Onimusha-Kr)
+
+**도구**
+
+- [Insignia 원클릭](https://github.com/OldManCraveGuitars-bit/Insignia-One) · 구형 Xbox Live 대체 서비스 Insignia 자동 가입 도우미 (Android ARM64) · [APK 다운로드](https://github.com/OldManCraveGuitars-bit/Insignia-One/releases/download/v1.2.0-alpha15/Insignia-One-1.2.0-alpha15-arm64.apk)
 
 </details>
 

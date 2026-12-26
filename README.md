@@ -1,10 +1,10 @@
 # 기타 깎는 노인 · 게임 한글화
 
-**18개 기종 · 게임 51개 · 기타 패치 2개 · 도구 1개**
+**19개 기종 · 게임 52개 · 기타 패치 2개 · 도구 1개**
 
 기종을 펼치고 게임 제목을 누르면 패치와 적용 방법을 확인할 수 있습니다.
 
-[닌텐도](#닌텐도) · [세가](#세가) · [소니](#소니) · [마이크로소프트](#마이크로소프트) · [NEC](#nec) · [반다이](#반다이) · [샤프](#샤프)　|　[전체 저장소](https://github.com/OldManCraveGuitars-bit?tab=repositories)
+[닌텐도](#닌텐도) · [세가](#세가) · [소니](#소니) · [마이크로소프트](#마이크로소프트) · [NEC](#nec) · [반다이](#반다이) · [샤프](#샤프) · [후지쯔](#후지쯔)　|　[전체 저장소](https://github.com/OldManCraveGuitars-bit?tab=repositories)
 
 ## 닌텐도
 
@@ -185,5 +185,14 @@
 <summary><strong>X68000</strong>　1개</summary>
 
 - [장갑기병 보톰즈 데드 애쉬](https://github.com/OldManCraveGuitars-bit/X68000-Armored-Trooper-Votoms-Dead-Ash-Kr) · [v0.7](https://github.com/OldManCraveGuitars-bit/X68000-Armored-Trooper-Votoms-Dead-Ash-Kr/releases/tag/v0.7) · [Windows 패처](https://github.com/OldManCraveGuitars-bit/X68000-Armored-Trooper-Votoms-Dead-Ash-Kr/releases/download/v0.7/Votoms-KR-v0.7-Windows.zip) · [BPS 패치](https://github.com/OldManCraveGuitars-bit/X68000-Armored-Trooper-Votoms-Dead-Ash-Kr/releases/download/v0.7/Votoms-KR-v0.7-BPS.zip)
+
+</details>
+
+## 후지쯔
+
+<details open>
+<summary><strong>FM TOWNS · FM 타운즈</strong>　1개</summary>
+
+- [신비한 바다의 나디아](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Nadia-Kr) · [v0.7](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Nadia-Kr/releases/tag/v0.7) · [Windows 패처 R2 다운로드](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Nadia-Kr/releases/download/v0.7/FMTOWNS-Nadia-Kr-v0.7-Windows-R2.zip)
 
 </details>

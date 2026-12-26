@@ -1,6 +1,6 @@
 # 기타 깎는 노인 · 게임 한글화
 
-**19개 기종 · 게임 52개 · 기타 패치 2개 · 도구 1개**
+**19개 기종 · 게임 53개 · 기타 패치 2개 · 도구 1개**
 
 기종을 펼치고 게임 제목을 누르면 패치와 적용 방법을 확인할 수 있습니다.
 
@@ -115,9 +115,10 @@
 </details>
 
 <details>
-<summary><strong>PS2 · 플레이스테이션 2</strong>　2개</summary>
+<summary><strong>PS2 · 플레이스테이션 2</strong>　3개</summary>
 
 - [내일의 죠 〈하얗게 불태워라!〉](https://github.com/OldManCraveGuitars-bit/PS2-Ashita-no-Joe-Masshiro-ni-Moe-Tsukiro-Kr)
+- [돌격!! 크로마티 고교 〈이거 혹시 게임인가?! 편〉](https://github.com/OldManCraveGuitars-bit/PS2-Sakigake-Cromartie-Koukou-Kore-wa-Hyotto-Shite-Game-Nano-ka-Hen-Kr) · [v1.1](https://github.com/OldManCraveGuitars-bit/PS2-Sakigake-Cromartie-Koukou-Kore-wa-Hyotto-Shite-Game-Nano-ka-Hen-Kr/releases/tag/v1.1) · [Windows 패처](https://github.com/OldManCraveGuitars-bit/PS2-Sakigake-Cromartie-Koukou-Kore-wa-Hyotto-Shite-Game-Nano-ka-Hen-Kr/releases/download/v1.1/Cromartie-Kr-Patcher-v1.1.exe)
 - [삐리리 불어봐! 재규어 〈내일의 점프〉](https://github.com/OldManCraveGuitars-bit/PS2-Pyuu-to-Fuku-Jaguar-Ashita-no-Jump-Kr)
 
 </details>

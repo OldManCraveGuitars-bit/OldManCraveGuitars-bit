@@ -1,12 +1,19 @@
 # 기타 깎는 노인 · 게임 한글화
 
-**19개 기종 · 게임 54개 · 기타 패치 2개 · 도구 1개**
+**20개 기종 · 게임 55개 · 기타 패치 2개 · 도구 1개**
 
 기종을 펼치고 게임 제목을 누르면 패치와 적용 방법을 확인할 수 있습니다.
 
 [닌텐도](#닌텐도) · [세가](#세가) · [소니](#소니) · [마이크로소프트](#마이크로소프트) · [NEC](#nec) · [반다이](#반다이) · [샤프](#샤프) · [후지쯔](#후지쯔)　|　[전체 저장소](https://github.com/OldManCraveGuitars-bit?tab=repositories)
 
 ## 닌텐도
+
+<details open>
+<summary><strong>FC · 패미컴</strong>　1개</summary>
+
+- [세인트 세이야 황금전설](https://github.com/OldManCraveGuitars-bit/NES-Saint-Seiya-Ougon-Densetsu-Kr) · [v0.8](https://github.com/OldManCraveGuitars-bit/NES-Saint-Seiya-Ougon-Densetsu-Kr/releases/tag/v0.8)
+
+</details>
 
 <details open>
 <summary><strong>FDS · 패미컴 디스크 시스템</strong>　1개</summary>

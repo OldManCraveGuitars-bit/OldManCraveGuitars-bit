@@ -1,6 +1,6 @@
 # 기타 깎는 노인 · 게임 한글화
 
-**20개 기종 · 게임 55개 · 기타 패치 2개 · 도구 1개**
+**20개 기종 · 게임 56개 · 기타 패치 2개 · 도구 1개**
 
 기종을 펼치고 게임 제목을 누르면 패치와 적용 방법을 확인할 수 있습니다.
 
@@ -133,7 +133,7 @@
 ## 마이크로소프트
 
 <details>
-<summary><strong>XBOX · 엑스박스</strong>　12개 + 도구 1개</summary>
+<summary><strong>XBOX · 엑스박스</strong>　13개 + 도구 1개</summary>
 
 - [건 발키리](https://github.com/OldManCraveGuitars-bit/XBOX-GunValkyrie-Kr)
 - [렌타 히어로 No.1](https://github.com/OldManCraveGuitars-bit/XBOX-Rent-A-Hero-No1-Kr)
@@ -143,6 +143,7 @@
 - [스파이크아웃 배틀 스트리트](https://github.com/OldManCraveGuitars-bit/XBOX-Spikeout-Battle-Street-Kr)
 - [심슨 가족 히트 앤 런](https://github.com/OldManCraveGuitars-bit/XBOX-The-Simpsons-Hit-Run-Kr)
 - [아우토 모델리스타](https://github.com/OldManCraveGuitars-bit/XBOX-Auto-Modellista-Kr)
+- [유어셀프 피트니스](https://github.com/OldManCraveGuitars-bit/XBOX-Yourself-Fitness-Kr) · [v1.0](https://github.com/OldManCraveGuitars-bit/XBOX-Yourself-Fitness-Kr/releases/tag/v1.0) · [Windows 패처](https://github.com/OldManCraveGuitars-bit/XBOX-Yourself-Fitness-Kr/releases/download/v1.0/Yourself-Fitness-Kr-Patcher-v1.0.exe)
 - [크레이지 택시 3](https://github.com/OldManCraveGuitars-bit/XBOX-Crazy-Taxi-3-Kr)
 - [트라이앵글 어게인](https://github.com/OldManCraveGuitars-bit/XBOX-Triangle-Again-Kr)
 - [판타시스타 온라인 에피소드 I & II](https://github.com/OldManCraveGuitars-bit/XBOX-Phantasy-Star-Online-Episode-I-II-Kr)

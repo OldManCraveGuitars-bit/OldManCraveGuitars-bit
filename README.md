@@ -1,6 +1,6 @@
 # 기타 깎는 노인 · 게임 한글화
 
-**20개 기종 · 게임 57개 · 기타 패치 2개 · 도구 1개**
+**20개 기종 · 게임 58개 · 기타 패치 2개 · 도구 1개**
 
 기종을 펼치고 게임 제목을 누르면 패치와 적용 방법을 확인할 수 있습니다.
 
@@ -200,10 +200,11 @@
 ## 후지쯔
 
 <details open>
-<summary><strong>FM TOWNS · FM 타운즈</strong>　3개</summary>
+<summary><strong>FM TOWNS · FM 타운즈</strong>　4개</summary>
 
 - [노스탤지어 1907](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Nostalgia-1907-Kr) · [v0.81](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Nostalgia-1907-Kr/releases/tag/v0.81) · [Windows 패처 다운로드](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Nostalgia-1907-Kr/releases/download/v0.81/Nostalgia1907-FMTOWNS-KR-v0.81-Windows.zip)
 - [룸 (LOOM)](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Loom-Kr) · [V0.8](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Loom-Kr/releases/tag/V0.8) · [Windows 패처 다운로드](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Loom-Kr/releases/download/V0.8/FMTOWNS-Loom-Kr-V0.8-Windows.zip)
+- [사일런트 뫼비우스 〈CASE TITANIC〉](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Silent-Mobius-Case-Titanic-Kr) · [V0.8](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Silent-Mobius-Case-Titanic-Kr/releases/tag/V0.8) · [Windows 패처 다운로드](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Silent-Mobius-Case-Titanic-Kr/releases/download/V0.8/FMTOWNS-Silent-Mobius-Case-Titanic-Kr-V0.8-Windows.zip)
 - [신비한 바다의 나디아](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Nadia-Kr) · [v0.7](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Nadia-Kr/releases/tag/v0.7) · [Windows 패처 R2 다운로드](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Nadia-Kr/releases/download/v0.7/FMTOWNS-Nadia-Kr-v0.7-Windows-R2.zip)
 
 </details>

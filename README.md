@@ -1,6 +1,6 @@
 # 기타 깎는 노인 · 게임 한글화
 
-**20개 기종 · 게임 60개 · 기타 패치 2개 · 도구 1개**
+**20개 기종 · 게임 61개 · 기타 패치 2개 · 도구 1개**
 
 기종을 펼치고 게임 제목을 누르면 패치와 적용 방법을 확인할 수 있습니다.
 
@@ -26,10 +26,11 @@
 </details>
 
 <details open>
-<summary><strong>SFC · 슈퍼 패미컴</strong>　5개</summary>
+<summary><strong>SFC · 슈퍼 패미컴</strong>　6개</summary>
 
 - [과장 시마 고사쿠 슈퍼 비즈니스 어드벤처](https://github.com/OldManCraveGuitars-bit/SFC-Kachou-Shima-Kousaku-Super-Business-Adventure-KR) ⭐
 - [나아가라 에비스마루 꼭두각시 미로 〈사라진 고에몽의 수수께끼!!〉](https://github.com/OldManCraveGuitars-bit/SFC-Soreyuke-Ebisumaru-Karakuri-Meiro-Kieta-Goemon-no-Nazo-Kr) · [v0.8](https://github.com/OldManCraveGuitars-bit/SFC-Soreyuke-Ebisumaru-Karakuri-Meiro-Kieta-Goemon-no-Nazo-Kr/releases/tag/v0.8)
+- [힘내라 고에몽 2 〈기상천외 장군 마기네스〉](https://github.com/OldManCraveGuitars-bit/SFC-Ganbare-Goemon-2-Kiteretsu-Shougun-Magginesu-Kr) · [v0.81](https://github.com/OldManCraveGuitars-bit/SFC-Ganbare-Goemon-2-Kiteretsu-Shougun-Magginesu-Kr/releases/tag/v0.81)
 - [힘내라 고에몽 3](https://github.com/OldManCraveGuitars-bit/SFC-Ganbare-Goemon-3-Shishi-Juurokubee-no-Karakuri-Manjigatame-Kr) ⭐
 - [힘내라 고에몽 반짝반짝 여행 〈내가 댄서가 된 이유〉](https://github.com/OldManCraveGuitars-bit/SFC-Ganbare-Goemon-Kirakira-Douchuu-Boku-ga-Dancer-ni-Natta-Wake-Kr) ⭐
 - [CB 캐라 워즈 〈잃어버린 개그〉](https://github.com/OldManCraveGuitars-bit/SFC-CB-Chara-Wars-Ushinawareta-Gag-KR)

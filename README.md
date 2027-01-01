@@ -175,7 +175,7 @@
 <summary><strong>PC-FX</strong>　3개 + 기타 패치 2개</summary>
 
 - [데어 랑그릿사 FX](https://github.com/OldManCraveGuitars-bit/langrisser-fx-korean-patch) ⭐
-- [큐티 하니 FX](https://github.com/OldManCraveGuitars-bit/PCFX-Cutey-Honey-FX-Kr) ⭐ · [v1.0](https://github.com/OldManCraveGuitars-bit/PCFX-Cutey-Honey-FX-Kr/releases/tag/v1.0) · [Windows 패처](https://github.com/OldManCraveGuitars-bit/PCFX-Cutey-Honey-FX-Kr/releases/download/v1.0/Cutey-Honey-FX-Kr-Patcher-v1.0.exe) · [xdelta 패치](https://github.com/OldManCraveGuitars-bit/PCFX-Cutey-Honey-FX-Kr/releases/download/v1.0/Cutey-Honey-FX-Kr-v1.0.xdelta)
+- [큐티 하니 FX](https://github.com/OldManCraveGuitars-bit/PCFX-Cutey-Honey-FX-Kr) ⭐ 
 - [팀 이노센트](https://github.com/OldManCraveGuitars-bit/PC-FX-Team-Innocent-Kr) ⭐
 
 **기타 패치**

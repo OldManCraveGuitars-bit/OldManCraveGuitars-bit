@@ -199,8 +199,7 @@
 <details open>
 <summary><strong>X68000</strong>　1개</summary>
 
-- [장갑기병 보톰즈 데드 애쉬](https://github.com/OldManCraveGuitars-bit/X68000-Armored-Trooper-Votoms-Dead-Ash-Kr) · [v0.7](https://github.com/OldManCraveGuitars-bit/X68000-Armored-Trooper-Votoms-Dead-Ash-Kr/releases/tag/v0.7) · [Windows 패처](https://github.com/OldManCraveGuitars-bit/X68000-Armored-Trooper-Votoms-Dead-Ash-Kr/releases/download/v0.7/Votoms-KR-v0.7-Windows.zip) · [BPS 패치](https://github.com/OldManCraveGuitars-bit/X68000-Armored-Trooper-Votoms-Dead-Ash-Kr/releases/download/v0.7/Votoms-KR-v0.7-BPS.zip)
-
+- [장갑기병 보톰즈 데드 애쉬](https://github.com/OldManCraveGuitars-bit/X68000-Armored-Trooper-Votoms-Dead-Ash-Kr) 
 </details>
 
 ## 후지쯔
@@ -208,9 +207,9 @@
 <details open>
 <summary><strong>FM TOWNS · FM 타운즈</strong>　4개</summary>
 
-- [노스탤지어 1907](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Nostalgia-1907-Kr) · [v0.81](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Nostalgia-1907-Kr/releases/tag/v0.81) · [Windows 패처 다운로드](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Nostalgia-1907-Kr/releases/download/v0.81/Nostalgia1907-FMTOWNS-KR-v0.81-Windows.zip)
-- [룸 (LOOM)](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Loom-Kr) · [V0.8](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Loom-Kr/releases/tag/V0.8) · [Windows 패처 다운로드](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Loom-Kr/releases/download/V0.8/FMTOWNS-Loom-Kr-V0.8-Windows.zip)
-- [사일런트 뫼비우스 〈CASE TITANIC〉](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Silent-Mobius-Case-Titanic-Kr) · [V0.8](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Silent-Mobius-Case-Titanic-Kr/releases/tag/V0.8) · [Windows 패처 다운로드](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Silent-Mobius-Case-Titanic-Kr/releases/download/V0.8/FMTOWNS-Silent-Mobius-Case-Titanic-Kr-V0.8-Windows.zip)
-- [신비한 바다의 나디아](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Nadia-Kr) · [v0.71](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Nadia-Kr/releases/tag/v0.71) · [Windows 패처 R3 다운로드](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Nadia-Kr/releases/download/v0.71/FMTOWNS-Nadia-Kr-v0.71-Windows-R3.zip)
+- [노스탤지어 1907](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Nostalgia-1907-Kr) 
+- [룸 (LOOM)](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Loom-Kr) 
+- [사일런트 뫼비우스 〈CASE TITANIC〉](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Silent-Mobius-Case-Titanic-Kr) 
+- [신비한 바다의 나디아](https://github.com/OldManCraveGuitars-bit/FMTOWNS-Nadia-Kr) 
 
 </details>

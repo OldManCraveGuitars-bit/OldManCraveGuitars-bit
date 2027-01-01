@@ -1,6 +1,6 @@
 # 기타 깎는 노인 · 게임 한글화
 
-**20개 기종 · 게임 61개 · 기타 패치 2개 · 도구 1개**
+**20개 기종 · 게임 62개 · 기타 패치 2개 · 도구 1개**
 
 기종을 펼치고 게임 제목을 누르면 패치와 적용 방법을 확인할 수 있습니다.
 
@@ -172,9 +172,10 @@
 </details>
 
 <details>
-<summary><strong>PC-FX</strong>　2개 + 기타 패치 2개</summary>
+<summary><strong>PC-FX</strong>　3개 + 기타 패치 2개</summary>
 
 - [데어 랑그릿사 FX](https://github.com/OldManCraveGuitars-bit/langrisser-fx-korean-patch) ⭐
+- [큐티 하니 FX](https://github.com/OldManCraveGuitars-bit/PCFX-Cutey-Honey-FX-Kr) ⭐ · [v1.0](https://github.com/OldManCraveGuitars-bit/PCFX-Cutey-Honey-FX-Kr/releases/tag/v1.0) · [Windows 패처](https://github.com/OldManCraveGuitars-bit/PCFX-Cutey-Honey-FX-Kr/releases/download/v1.0/Cutey-Honey-FX-Kr-Patcher-v1.0.exe) · [xdelta 패치](https://github.com/OldManCraveGuitars-bit/PCFX-Cutey-Honey-FX-Kr/releases/download/v1.0/Cutey-Honey-FX-Kr-v1.0.xdelta)
 - [팀 이노센트](https://github.com/OldManCraveGuitars-bit/PC-FX-Team-Innocent-Kr) ⭐
 
 **기타 패치**
